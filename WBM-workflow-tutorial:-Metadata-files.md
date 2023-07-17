@@ -67,7 +67,7 @@ The -bldSpool 1 NC argument tells wbm.pl to build NetCDF files alongside the bin
 
 You should see instructions printed to the screen on how to monitor the progress of your binary file generation, and the location of the log file.
 
-** d. Look at the binary input data**
+**d. Look at the binary input data**
 Notice that there are both binary (.dat) files and a NetCDF (.nc) file in spool/
 
 >ls spool/Merrimack_stn210_Subset/cfsr_prectot_d/
