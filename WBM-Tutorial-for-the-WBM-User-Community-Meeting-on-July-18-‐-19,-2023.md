@@ -13,9 +13,9 @@ Log in to Rapid:
 
 If you have never logged into Rapid before, type the default password (provided in-person at the meeting).  Then type "passwd" and the system will prompt you to set a unique password. You will need to type this unique password twice.
 
-Navigate to your home area:
+You will automatically start in your home area, located here:
 
-> cd /net/nfs/rapid/data/WBM_community_workshop_2023/home/username/
+> /net/nfs/rapid/data/WBM_community_workshop_2023/home/username/
 
 Look at the files in your home area:
 ls -lh
@@ -53,7 +53,7 @@ Open test.init for viewing:
 
 This simple test file contains the minimum inputs required for WBM to run. 
 
-On Line 7, there is a directory path for output.  Replace the word “test” with your home area. For example, change:
+On Line 6, there is a directory path for output.  Replace the word “test” with your home area. For example, change:
 
 /net/nfs/rapid/data/WBM_community_workshop_2023/home/**test**/wbm_output/WBM_test 
 
@@ -92,7 +92,7 @@ Check that the end-of-year summary matches these values:
 
 **4.	Look at the output**
 
-Navigate to the wbm_output directory within your home area (this is where to told the model to put the output!):
+Navigate to the wbm_output directory within your home area (this is where you told the model to put the output!):
 
 > ls wbm_output/
 
@@ -157,7 +157,7 @@ I recommend downloading this file to your local machine for viewing
 
 Open the file wbm_init/test.init
 
-Line 18 has the key “Output_vars”. Add new output variables to this list. The list is space-delimited, so any space character (space, tab, or new line) works. Don’t add a comma or any other character delimeter to the list. 
+Line 17 has the key “Output_vars”. Add new output variables to this list. The list is space-delimited, so any space character (space, tab, or new line) works. Don’t add a comma or any other character delimeter to the list. 
 
 Run wbm.pl with -rm flag. This flag removes the old results
 
