@@ -1,6 +1,6 @@
 This page is based on running WBM and other models in containers on Penn State University's ROAR computing system.  
 
-Issues and policies discovered that caused problems include:
+Issues and policies discovered that caused problems with containers and WBM include:
 
 1. Does the system automatically mount the local file system to the container environment? 
 
